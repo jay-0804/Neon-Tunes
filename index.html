@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeonTunes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>NeonTunes</h1>
+    <p>Your futuristic portal to trending music and lyrics</p>
+  </header>
+
+  <!-- Search Box -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search for songs...">
+    <button class="button-neon" onclick="searchSongs()">Search</button>
+  </div>
+
+  <!-- Search Results -->
+  <div class="results" id="results"></div>
+
+  <!-- Trending Songs Section -->
+  <section class="section">
+    <h2>Trending Songs</h2>
+    <div class="section-grid">
+      <div class="template-card">
+        <img src="https://i.ytimg.com/vi/d28NLh9IT14/sddefault.jpg" alt="Levitating">
+        <h3>Levitating</h3>
+        <p>Dua Lipa</p>
+        <button class="button-neon" onclick="playSong('song1.mp3')">Play</button>
+      </div>
+      <div class="template-card">
+        <img src="https://m.media-amazon.com/images/M/MV5BZTk5NDRiYjctM2EwNy00NWMzLWFlMDQtZTRiZGU3MjY1MTYxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Save Your Tears">
+        <h3>Save Your Tears</h3>
+        <p>The Weeknd</p>
+        <button class="button-neon" onclick="playSong('song2.mp3')">Play</button>
+      </div>
+      <div class="template-card">
+        <img src="https://i1.sndcdn.com/artworks-Ry3hv3gJmAKqHXsw-0c2wFQ-t500x500.jpg" alt="Peaches">
+        <h3>Peaches</h3>
+        <p>Justin Bieber</p>
+        <button class="button-neon" onclick="playSong('song3.mp3')">Play</button>
+      </div>
+      <div class="template-card">
+        <img src="https://i.ytimg.com/vi/rJBRcoS7_JA/maxresdefault.jpg" alt="Stay">
+        <h3>Stay</h3>
+        <p>The Kid LAROI & Justin Bieber</p>
+        <button class="button-neon" onclick="playSong('song4.mp3')">Play</button>
+      </div>
+      <div class="template-card">
+        <img src="https://i1.sndcdn.com/artworks-Eke4dWZTIrXCkXPW-hX2ihg-t500x500.jpg" alt="Blinding Lights">
+        <h3>Blinding Lights</h3>
+        <p>The Weeknd</p>
+        <button class="button-neon" onclick="playSong('song5.mp3')">Play</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lyrics Modal -->
+  <div class="modal" id="lyricsModal">
+    <div class="modal-content">
+      <span class="close" onclick="closeLyrics()">&times;</span>
+      <h2 id="lyricsTitle"></h2>
+      <pre id="lyricsText"></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    function playSong(file) {
+      const audio = new Audio(file);
+      audio.play();
+    }
+    function closeLyrics() {
+      document.getElementById("lyricsModal").style.display = "none";
+    }
+    // Make sure your searchSongs() populates .results with <div class="card">
+  </script>
+
+</body>
+</html>
+
+
+
